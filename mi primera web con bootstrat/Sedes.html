@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi primera web con Nootstrap</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer"/>
+</head>
+<body>
+    <header class="mycc-header">
+        <nav class="navbar navbar-expand-sm mycc-nav" style="background-color: rgb(212, 147, 67) !important;">
+            <div class="container-fluid">
+                <button class="navbar-toggler border-white text-white" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo01" aria-controls="navbarTogglerDemo01" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarTogglerDemo01">
+                    <a class="navbar-brand text-white fw-bold mycc-logo-marca" href="index.html">Esencia Audiovisual</a>
+                    <ul class="navbar-nav ms-auto mb-2 mb-sm-0 mycc-lista-enlaces">
+                        <li class="nav-item">
+                            <a class="nav-link text-white active mycc-enlace-activo" aria-current="page" href="index.html">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white mycc-enlace-menu" href="Nosotros.html">Nosotros</a>
+                        </li>
+                        
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle text-white mycc-enlace-dropdown" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Servicios
+                            </a>
+                            <ul class="dropdown-menu mycc-menu" aria-labelledby="navbarDropdown">
+                                <li><a class="dropdown-item mycc-item-servicio" href="Servicios.html">Fotografía Familiar</a></li>
+                                <li><a class="dropdown-item" href="Servicios.html">Fotografía de Quinceañeros</a></li>
+                                <li><a class="dropdown-item" href="Servicios.html">Fotografía de Bodas</a></li>
+                                <li><a class="dropdown-item" href="Servicios.html">Fotografía de Embarazadas</a></li>
+                                <li><a class="dropdown-item" href="Servicios.html">Fotografía de Graduación</a></li>
+                                <li><a class="dropdown-item" href="Servicios.html">Fotografía de Parejas</a></li>
+                                <li><a class="dropdown-item" href="Servicios.html">Fotografía de LinkedIn</a></li>
+                                <li><a class="dropdown-item" href="Servicios.html">Fotografía de Niños</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white mycc-enlace-menu" href="Paquetes.html">Paquetes</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white mycc-enlace-menu" href="Sedes.html">Sedes</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white mycc-enlace-menu" href="Reservas.html">Reservas</a>
+                        </li>
+                    </ul>
+                
+                    <form class="d-flex mycc-buscador-nav" role="search">
+                        <input class="form-control me-2 rounded-3" type="search" placeholder="Buscar" aria-label="Buscar"/>
+                        <button class="btn mycc-btn-buscar" type="submit" style="background-color: black !important; border: 2px solid rgb(212, 147, 67) !important; color: white !important;">Buscar</button>
+                    </form>
+                </div> 
+            </div>
+        </nav>
+    </header>
+
+    <section class="sedes py-5" id="sedes" style="background-color: #ecd2a4 !important;">
+        <div class="container mycc-contenedor-sedes">
+            <h2 class="text-center mb-2 fw-bold mycc-titulo-sedes">Nuestras Sedes</h2>
+            <p class="text-center text-muted mb-5 mycc-subtexto-sedes">Visítanos en cualquiera de nuestros estudios equipados con tecnología de vanguardia</p>
+
+            <div class="row g-4 text-center mycc-fila-sedes">
+                
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="p-3 border rounded-4 shadow-sm bg-white h-100 d-flex flex-column justify-content-between mycc-tarjeta-sede" style="border: 3px solid #ffffff !important;">
+
+                        <div class="text-center mycc-cabecera-sede">
+                            <h3 class="h5 fw-bold mb-2 mycc-nombre-sede" style="color: rgb(212, 147, 67);">Miraflores</h3>
+                            <p class="text-muted small mb-3 mycc-direccion-sede"><i class="fa-solid fa-location-dot me-1"></i> Av. Larco 456, Miraflores</p>
+                        </div>
+                        <div class="ratio ratio-4x3 rounded-3 overflow-hidden border mb-3 mycc-marco-foto-sede">
+                            <img src="img/sede_miraflores.png" alt="Estudio Esencia Audiovisual Miraflores" class="img-fluid mycc-img-sede" style="object-fit: cover; width: 100%; height: 100%;">
+                        </div>
+                        <div class="ratio ratio-4x3 rounded-3 overflow-hidden border mycc-marco-mapa-sede">
+                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3900.850436302827!2d-77.0316868240193!3d-12.122384043315233!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105c81974d1df35%3A0xe8ed0391ceef9858!2sAv.%20Jos%C3%A9%20Larco%20456%2C%20Miraflores%2015074!5e0!3m2!1ses!2spe!4v1783327068467!5m2!1ses!2spe" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="p-3 border rounded-4 shadow-sm bg-white h-100 d-flex flex-column justify-content-between mycc-tarjeta-sede" style="border: 3px solid #ffffff !important;">
+                        <div class="mycc-cabecera-sede">
+                            <h3 class="h5 fw-bold mb-2 mycc-nombre-sede" style="color: rgb(212, 147, 67);">La Molina</h3>
+                            <p class="text-muted small mb-3 mycc-direccion-sede"><i class="fa-solid fa-location-dot me-1"></i> Av. Raúl Ferrero 1200, La Molina</p>
+                        </div>
+                        <div class="ratio ratio-4x3 rounded-3 overflow-hidden border mb-3 mycc-marco-foto-sede">
+                            <img src="img/sede_lamolina.png" alt="Estudio Esencia Audiovisual La Molina" class="img-fluid mycc-img-sede" style="object-fit: cover; width: 100%; height: 100%;">
+                        </div>
+                        <div class="ratio ratio-4x3 rounded-3 overflow-hidden border mycc-marco-mapa-sede">
+                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3901.326365690716!2d-76.95235532401986!3d-12.089795342705315!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105c78baaf8390d%3A0x1611e952180f89fa!2sFrente%20Molina%20plza%2C%20Av.%20Ra%C3%BAl%20Ferrero%201200%2C%20Lima%2015024!5e0!3m2!1ses!2spe!4v1783327236659!5m2!1ses!2spe" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="p-3 border rounded-4 shadow-sm bg-white h-100 d-flex flex-column justify-content-between mycc-tarjeta-sede" style="border: 3px solid #ffffff !important;">
+                        <div class="mycc-cabecera-sede">
+                            <h3 class="h5 fw-bold mb-2 mycc-nombre-sede" style="color: rgb(212, 147, 67);">Lince</h3>
+                            <p class="text-muted small mb-3 mycc-direccion-sede"><i class="fa-solid fa-location-dot me-1"></i> Av. Arequipa 2100, Lince</p>
+                        </div>
+                        <div class="ratio ratio-4x3 rounded-3 overflow-hidden border mb-3 mycc-marco-foto-sede">
+                            <img src="img/sede_lince.png" alt="Estudio Esencia Audiovisual Lince" class="img-fluid mycc-img-sede" style="object-fit: cover; width: 100%; height: 100%;">
+                        </div>
+                        <div class="ratio ratio-4x3 rounded-3 overflow-hidden border mycc-marco-mapa-sede">
+                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3901.388359139431!2d-77.0369421240198!3d-12.085544042625871!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105c915c1769e09%3A0x56932b8c5b11c972!2sAv.%20Arequipa%202100%2C%20Lince%2015046!5e0!3m2!1ses!2spe!4v1783327260915!5m2!1ses!2spe" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="p-3 border rounded-4 shadow-sm bg-white h-100 d-flex flex-column justify-content-between mycc-tarjeta-sede" style="border: 3px solid #ffffff !important;">
+                        <div class="mycc-cabecera-sede">
+                            <h3 class="h5 fw-bold mb-2 mycc-nombre-sede" style="color: rgb(212, 147, 67);">San Miguel</h3>
+                            <p class="text-muted small mb-3 mycc-direccion-sede"><i class="fa-solid fa-location-dot me-1"></i> Av. de la Marina 2500, San Miguel</p>
+                        </div>
+                        
+                        <div class="ratio ratio-4x3 rounded-3 overflow-hidden border mb-3 mycc-marco-foto-sede">
+                            <img src="img/sede_sanmiguel.png" alt="Estudio Esencia Audiovisual San Miguel" class="img-fluid mycc-img-sede" style="object-fit: cover; width: 100%; height: 100%;">
+                        </div>
+
+                        <div class="ratio ratio-4x3 rounded-3 overflow-hidden border mycc-marco-mapa-sede">
+                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3901.520513234609!2d-77.09199182402007!3d-12.07647644245652!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105c96fdd10d39b%3A0x3607b4f592c55342!2sSupermercado%20Metro%2C%20Av.%20de%20la%20Marina%202500%2C%20San%20Miguel%2015088!5e0!3m2!1ses!2spe!4v1783324728334!5m2!1ses!2spe" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" class="mycc-iframe-mapa"></iframe>
+                        </div>
+
+                    </div> 
+                </div> 
+
+            </div> 
+        </div>
+    </section>
+
+    <footer class="bg-dark text-light py-3 mycc-footer">
+        <div class="container-fluid px-4 mycc-contenedor-footer">
+            <div class="row text-center align-items-center mb-5 mycc-fila-footer">
+            
+            <div class="col-12 col-md-4">
+                <h6 class="text-white mb-2 small font-weight-bold mycc-subtitulo-footer">ESENCIA AUDIOVISUAL</h6>
+                <p class="text-white-50 mb-0 mx-auto mycc-texto-descripcion" style="font-size: 0.75rem; line-height: 1.4; max-width: 320px;">
+                    Transformamos momentos y conceptos en imágenes memorables. Combinamos técnica visual, dirección artística y producción en estudio para capturar la verdadera esencia de cada persona, producto o proyecto.
+                </p>
+            </div>
+            
+            <div class="col-12 col-md-4">
+                <h6 class="text-white mb-2 small font-weight-bold mycc-subtitulo-footer">NUESTRAS REDES</h6>
+                <ul class="list-unstyled list-inline d-flex justify-content-center gap-3 mb-0 mycc-lista-redes" style="font-size: 1.1rem;">
+                    <li class="list-inline-item"><a href="#" class="text-light mycc-enlace-red"><i class="fa-brands fa-facebook fa-xl"></i></a></li>
+                    <li class="list-inline-item"><a href="#" class="text-light mycc-enlace-red"><i class="fa-brands fa-instagram fa-xl"></i></a></li>
+                    <li class="list-inline-item"><a href="#" class="text-light mycc-enlace-red"><i class="fa-brands fa-youtube fa-xl"></i></a></li>
+                    <li class="list-inline-item"><a href="#" class="text-light mycc-enlace-red"><i class="fa-brands fa-tiktok fa-xl"></i></a></li>
+                </ul>
+            </div>
+
+            <div class="col-12 col-md-4 d-flex flex-column align-items-center">
+                <h6 class="text-white mb-2 small font-weight-bold mycc-subtitulo-footer">SEDES</h6>
+                <ul class="list-unstyled mb-3 mycc-lista-sedes" style="font-size: 0.75rem; line-height: 1.4;">
+                    <li><a href="#" class="text-light text-decoration-none mycc-enlace-sede">Miraflores</a></li>
+                    <li><a href="#" class="text-light text-decoration-none mycc-enlace-sede">La Molina</a></li>
+                    <li><a href="#" class="text-light text-decoration-none mycc-enlace-sede">Lince</a></li>
+                    <li><a href="#" class="text-light text-decoration-none mycc-enlace-sede">San Miguel</a></li>
+                </ul>
+    
+                <div class="text-center mycc-bloque-reclamaciones" style="width: 140px;">
+                    <a href="#" class="text-decoration-none text-light d-block mycc-enlace-reclamaciones">
+                        <p class="mb-1 font-weight-bold mycc-texto-reclamaciones" style="font-size: 0.6rem; letter-spacing: 0.3px; line-height: 1.1;">
+                            LIBRO DE RECLAMACIONES
+                        </p>
+                        <img src="img/libro1.png" alt="Libro de Reclamaciones" class="mycc-img-libro" style="width: 65px; height: auto; opacity: 0.6;">
+                    </a>
+                </div>
+            </div>
+
+            <div class="row border-top border-secondary pt-2 mt-3 mycc-fila-copyright">
+                <div class="col-12 text-center">
+                    <p class="mb-0 text-light mycc-texto-copyright" style="font-size: 0.7rem;">
+                        Copyright © 2026 Esencia Audiovisual. Todos los derechos reservados.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html> 

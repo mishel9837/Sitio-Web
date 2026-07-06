@@ -1,0 +1,36 @@
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+}
+
+
+footer {
+    margin-top: auto; 
+}
+
+html, 
+body, 
+section, 
+main, 
+.bg-light {
+    background-color: #ecd2a4;
+}
+
+.card, 
+.accordion-item,
+.p-4.border.rounded.shadow-sm,
+.p-3.border.rounded-4.shadow-sm.bg-white {
+    background-color: #ffffff;
+}
+
+
+
+
+
+
+
+
+
